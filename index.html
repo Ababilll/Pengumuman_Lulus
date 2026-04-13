@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengumuman Kelulusan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="konten">
+        <div class="logo">
+            <img src="/img/logo-final2-copy.png" alt="Logo SMAN 1 Dander" height="120px">
+        </div>
+        
+        <h2>LOGIN PENGUMUMAN</h2>
+        <h3>SMAN 1 DANDER</h3>
+
+        <form action="/check-login" method="POST">
+            <div class="login">
+                <label for="nisn">NISN / Nomor Peserta</label>
+                <input type="text" id="nisn" name="nisn" placeholder="Masukkan NISN" required>
+            </div>
+            <div class="login">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Masukkan Password" required>
+            </div>
+            <button type="submit">LOGIN</button>
+        </form>
+    </div>
+</body>
+</html>
