@@ -9,22 +9,22 @@
 <body>
     <div class="konten">
         <div class="logo">
-            <img src="/img/logo-final2-copy.png" alt="Logo SMAN 1 Dander" height="120px">
+            <img src="img/logo-final2-copy.png" alt="Logo SMAN 1 Dander" height="120px">
         </div>
         
-        <h2>LOGIN PENGUMUMAN</h2>
+        <h2>LOGIN PENGUMUMAN KELULUSAN</h2>
         <h3>SMAN 1 DANDER</h3>
 
-        <form action="/check-login" method="POST">
+        <form action="login.php" method="POST">
             <div class="login">
                 <label for="nisn">NISN / Nomor Peserta</label>
-                <input type="text" id="nisn" name="nisn" placeholder="Masukkan NISN" required>
+                <input type="text" name="nisn" placeholder="Masukkan NISN" required>
             </div>
             <div class="login">
                 <label for="password">Password</label>
-                <input type="password" id="password" name="password" placeholder="Masukkan Password" required>
+                <input type="password"  name="nis" placeholder="Masukkan Password" required>
             </div>
-            <button type="submit">LOGIN</button>
+            <button type="submit" name="login">LOGIN</button>
         </form>
     </div>
 </body>
